@@ -1,0 +1,1 @@
+import{r as e}from"./config-pages-CKAAwR55.js";var t=e;export{t as component};

@@ -1,0 +1,1 @@
+import{n as e}from"./project-pages-teff2zQo.js";var t=e;export{t as component};

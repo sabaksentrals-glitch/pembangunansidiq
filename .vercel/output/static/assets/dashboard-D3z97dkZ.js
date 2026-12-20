@@ -1,0 +1,1 @@
+import{n as e}from"./home-pages-r4U4t-ih.js";var t=e;export{t as component};
